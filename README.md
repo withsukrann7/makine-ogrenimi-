@@ -13,8 +13,6 @@ Bu depo, öğrenme sürecimi adım adım belgelemek ve çalışmalarımı payla�
 
 ## 🧪 İçerik
 
-Depoya zamanla aşağıdaki konularda çalışmalar eklemeyi planlıyorum:
-
 - 🧹 Veri hazırlama ve keşifsel veri analizi
 - 📊 Görselleştirme ve temel istatistik
 - 🤖 Denetimli öğrenme
